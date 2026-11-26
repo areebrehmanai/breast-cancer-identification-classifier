@@ -1,0 +1,8 @@
+torch>=2.0
+torchvision>=0.15
+numpy
+pillow
+scikit-learn
+matplotlib
+seaborn
+gradio>=4.0

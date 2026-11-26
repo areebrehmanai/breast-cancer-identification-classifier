@@ -1,0 +1,28 @@
+train 546 | val 117 | device cpu
+train class counts [normal, benign, malignant]: [93, 306, 147] | loss weights: [1.96, 0.59, 1.24]
+epoch  1 | train loss 1.097 acc 0.304 | val loss 1.094 acc 0.427 auc 0.595 | 41s
+epoch  2 | train loss 1.071 acc 0.397 | val loss 1.084 acc 0.513 auc 0.645 | 81s
+epoch  3 | train loss 1.058 acc 0.456 | val loss 1.052 acc 0.590 auc 0.738 | 119s
+epoch  4 | train loss 1.036 acc 0.505 | val loss 1.031 acc 0.667 auc 0.753 | 158s
+epoch  5 | train loss 1.028 acc 0.537 | val loss 1.000 acc 0.658 auc 0.779 | 197s
+epoch  6 | train loss 1.001 acc 0.577 | val loss 0.975 acc 0.718 auc 0.812 | 234s
+epoch  7 | train loss 0.965 acc 0.630 | val loss 0.934 acc 0.718 auc 0.846 | 273s
+epoch  8 | train loss 0.939 acc 0.619 | val loss 0.906 acc 0.718 auc 0.848 | 315s
+epoch  9 | train loss 0.896 acc 0.630 | val loss 0.869 acc 0.744 auc 0.872 | 356s
+epoch 10 | train loss 0.859 acc 0.659 | val loss 0.807 acc 0.821 auc 0.893 | 396s
+epoch 11 | train loss 0.819 acc 0.668 | val loss 0.791 acc 0.778 auc 0.905 | 435s
+epoch 12 | train loss 0.772 acc 0.698 | val loss 0.699 acc 0.838 auc 0.922 | 475s
+epoch 13 | train loss 0.719 acc 0.690 | val loss 0.663 acc 0.829 auc 0.934 | 515s
+epoch 14 | train loss 0.684 acc 0.714 | val loss 0.613 acc 0.838 auc 0.939 | 554s
+epoch 15 | train loss 0.638 acc 0.736 | val loss 0.587 acc 0.846 auc 0.952 | 594s
+epoch 16 | train loss 0.613 acc 0.745 | val loss 0.540 acc 0.838 auc 0.958 | 633s
+epoch 17 | train loss 0.567 acc 0.775 | val loss 0.496 acc 0.846 auc 0.959 | 671s
+epoch 18 | train loss 0.559 acc 0.758 | val loss 0.514 acc 0.872 auc 0.964 | 708s
+epoch 19 | train loss 0.515 acc 0.760 | val loss 0.455 acc 0.846 auc 0.962 | 748s
+epoch 20 | train loss 0.481 acc 0.780 | val loss 0.426 acc 0.855 auc 0.963 | 789s
+epoch 21 | train loss 0.482 acc 0.793 | val loss 0.405 acc 0.838 auc 0.965 | 829s
+epoch 22 | train loss 0.458 acc 0.806 | val loss 0.402 acc 0.863 auc 0.967 | 869s
+epoch 23 | train loss 0.425 acc 0.806 | val loss 0.514 acc 0.829 auc 0.959 | 912s
+epoch 24 | train loss 0.424 acc 0.810 | val loss 0.372 acc 0.838 auc 0.966 | 954s
+epoch 25 | train loss 0.382 acc 0.828 | val loss 0.349 acc 0.863 auc 0.972 | 997s
+best validation AUC 0.972; saved results/resnet18_best.pt

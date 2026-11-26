@@ -1,0 +1,94 @@
+resnet18 {
+ "test_images": 117,
+ "accuracy": 0.8547,
+ "macro_f1": 0.8455,
+ "macro_roc_auc": 0.96,
+ "per_class": {
+  "normal": {
+   "precision": 0.7037,
+   "recall": 0.95,
+   "f1": 0.8085,
+   "roc_auc": 0.9706,
+   "support": 20
+  },
+  "benign": {
+   "precision": 0.931,
+   "recall": 0.8182,
+   "f1": 0.871,
+   "roc_auc": 0.9433,
+   "support": 66
+  },
+  "malignant": {
+   "precision": 0.8438,
+   "recall": 0.871,
+   "f1": 0.8571,
+   "roc_auc": 0.9662,
+   "support": 31
+  }
+ },
+ "confusion_matrix": [
+  [
+   19,
+   1,
+   0
+  ],
+  [
+   7,
+   54,
+   5
+  ],
+  [
+   1,
+   3,
+   27
+  ]
+ ]
+}
+cnn {
+ "test_images": 117,
+ "accuracy": 0.453,
+ "macro_f1": 0.4627,
+ "macro_roc_auc": 0.8041,
+ "per_class": {
+  "normal": {
+   "precision": 0.2857,
+   "recall": 0.9,
+   "f1": 0.4337,
+   "roc_auc": 0.8103,
+   "support": 20
+  },
+  "benign": {
+   "precision": 0.7143,
+   "recall": 0.1515,
+   "f1": 0.25,
+   "roc_auc": 0.6982,
+   "support": 66
+  },
+  "malignant": {
+   "precision": 0.625,
+   "recall": 0.8065,
+   "f1": 0.7042,
+   "roc_auc": 0.904,
+   "support": 31
+  }
+ },
+ "confusion_matrix": [
+  [
+   18,
+   2,
+   0
+  ],
+  [
+   41,
+   10,
+   15
+  ],
+  [
+   4,
+   2,
+   25
+  ]
+ ]
+}
+Grad-CAM check: {'images': 97, 'pointing_game_hit_rate': 0.5361, 'mean_heat_share_inside_tumour': 0.3049}
+best model: resnet18 | figures and metrics.json saved in results

@@ -1,0 +1,16 @@
+train 546 | val 117 | device cpu
+train class counts [normal, benign, malignant]: [93, 306, 147] | loss weights: [1.96, 0.59, 1.24]
+epoch  1 | train loss 1.149 acc 0.352 | val loss 1.192 acc 0.282 auc 0.579 | 42s
+epoch  2 | train loss 1.084 acc 0.487 | val loss 1.151 acc 0.316 auc 0.696 | 83s
+epoch  3 | train loss 1.050 acc 0.399 | val loss 1.101 acc 0.274 auc 0.710 | 126s
+epoch  4 | train loss 1.051 acc 0.544 | val loss 0.954 acc 0.521 auc 0.775 | 170s
+epoch  5 | train loss 1.020 acc 0.463 | val loss 1.486 acc 0.188 auc 0.568 | 212s
+epoch  6 | train loss 1.035 acc 0.410 | val loss 0.880 acc 0.427 auc 0.815 | 254s
+epoch  7 | train loss 0.966 acc 0.487 | val loss 0.923 acc 0.316 auc 0.770 | 293s
+epoch  8 | train loss 0.996 acc 0.485 | val loss 1.249 acc 0.299 auc 0.700 | 335s
+epoch  9 | train loss 0.968 acc 0.493 | val loss 1.363 acc 0.248 auc 0.687 | 376s
+epoch 10 | train loss 0.980 acc 0.493 | val loss 1.016 acc 0.573 auc 0.724 | 417s
+epoch 11 | train loss 0.928 acc 0.586 | val loss 0.871 acc 0.479 auc 0.810 | 457s
+epoch 12 | train loss 0.898 acc 0.542 | val loss 0.879 acc 0.419 auc 0.793 | 496s
+early stopping: no validation AUC improvement for 6 epochs
+best validation AUC 0.815; saved results/cnn_best.pt
